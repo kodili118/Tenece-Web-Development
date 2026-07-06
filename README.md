@@ -7,4 +7,4 @@ I am a Computer Science student at Pan-Atlantic University about to enter 300 le
 I am mostly looking forward to making the most of this internship experience and meeting new people. I hope to gain many new skills by the end of the Internship duration and also work on my teamwork and public speaking skills.
 
 ## Fun facts about me
-Afun fact about me is i am an Identical Twin and i love watching movies with my spare time.
+A fun fact about me is i am an Identical Twin and i love watching movies with my spare time.
