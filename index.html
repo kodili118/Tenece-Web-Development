@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Technical Documentation</title>
+</head>
+<body>
+
+    <header>
+        <h1>Git Technical Documentation</h1>
+        <p>A beginner-friendly reference guide for essential Git commands.</p>
+    </header>
+
+    <nav aria-label="Documentation Navigation">
+        <h2>Contents</h2>
+        <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#installation">Installation</a></li>
+            <li><a href="#repository">Creating a Repository</a></li>
+            <li><a href="#branching">Branching</a></li>
+            <li><a href="#commits">Making Commits</a></li>
+            <li><a href="#remote">Working with Remote Repositories</a></li>
+            <li><a href="#commands-table">Git Command Reference</a></li>
+            <li><a href="#feedback">Feedback Form</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="introduction">
+            <header>
+                <h2>Introduction</h2>
+            </header>
+
+            <article>
+                <p>
+                    Git is a distributed version control system used to track
+                    changes in source code during software development. It enables
+                    collaboration, maintains project history, and allows developers
+                    to safely experiment using branches.
+                </p>
+
+                <figure>
+                    <img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png"
+                        alt="Official Git logo showing the Git version control system branding" width="250">
+                    <figcaption>Official Git Logo</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <section id="installation">
+            <header>
+                <h2>Installing Git</h2>
+            </header>
+
+            <article>
+                <p>Install Git from the official website.</p>
+
+                <pre><code>git --version</code></pre>
+
+                <p>
+                    Running the command above confirms that Git has been installed
+                    successfully.
+                </p>
+            </article>
+        </section>
+
+        <section id="repository">
+            <header>
+                <h2>Creating a Repository</h2>
+            </header>
+
+            <article>
+                <p>Create a new Git repository using:</p>
+
+                <pre><code>git init</code></pre>
+
+                <p>Clone an existing repository using:</p>
+
+                <pre><code>git clone https://github.com/username/repository.git</code></pre>
+
+            </article>
+        </section>
+
+        <section id="branching">
+            <header>
+                <h2>Branching</h2>
+            </header>
+
+            <article>
+                <p>Branches allow developers to work independently.</p>
+
+                <pre><code>git branch feature/login
+git checkout feature/login
+git switch main</code></pre>
+
+            </article>
+        </section>
+
+        <section id="commits">
+            <header>
+                <h2>Making Commits</h2>
+            </header>
+
+            <article>
+
+                <pre><code>git add .
+git commit -m "Initial project setup"</code></pre>
+
+                <p>
+                    Commits save snapshots of your project history.
+                </p>
+
+            </article>
+        </section>
+
+        <section id="remote">
+            <header>
+                <h2>Working with Remote Repositories</h2>
+            </header>
+
+            <article>
+
+                <pre><code>git remote add origin https://github.com/username/project.git
+git push -u origin main
+git pull origin main</code></pre>
+
+            </article>
+        </section>
+
+        <section id="commands-table">
+            <header>
+                <h2>Git Command Reference</h2>
+            </header>
+
+            <article>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Command</th>
+                            <th>Purpose</th>
+                            <th>Example</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th>git init</th>
+                            <td>Create a repository</td>
+                            <td>git init</td>
+                        </tr>
+
+                        <tr>
+                            <th>git clone</th>
+                            <td>Copy an existing repository</td>
+                            <td>git clone URL</td>
+                        </tr>
+
+                        <tr>
+                            <th>git status</th>
+                            <td>Show repository status</td>
+                            <td>git status</td>
+                        </tr>
+
+                        <tr>
+                            <th>git add</th>
+                            <td>Stage files</td>
+                            <td>git add .</td>
+                        </tr>
+
+                        <tr>
+                            <th>git commit</th>
+                            <td>Save staged changes</td>
+                            <td>git commit -m "message"</td>
+                        </tr>
+
+                        <tr>
+                            <th>git push</th>
+                            <td>Upload changes</td>
+                            <td>git push origin main</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </article>
+        </section>
+
+    </main>
+
+    <aside>
+        <h2>Helpful Tip</h2>
+
+        <p>
+            Use meaningful commit messages. A good example is:
+            <strong>feat: add documentation navigation</strong>.
+        </p>
+    </aside>
+
+    <footer>
+
+        <section id="feedback">
+
+            <header>
+                <h2>Documentation Feedback Form</h2>
+            </header>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="fullname">Full Name</label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required
+                        pattern="[A-Za-z ]{3,50}">
+                </p>
+
+                <p>
+                    <label for="email">Email Address</label><br>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </p>
+
+                <p>
+                    <label for="topic">Documentation Topic</label><br>
+                    <input type="text" id="topic" name="topic" placeholder="Topic you're referring to" required>
+                </p>
+
+                <p>
+                    <label for="rating">Rating (1-5)</label><br>
+                    <input type="number" id="rating" name="rating" min="1" max="5" placeholder="5" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number</label><br>
+                    <input type="tel" id="phone" name="phone" placeholder="08012345678" pattern="[0-9]{11}">
+                </p>
+
+                <p>
+                    <label for="comments">Comments</label><br>
+                    <textarea id="comments" name="comments" rows="6" cols="40" placeholder="Enter your feedback here..."
+                        required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit Feedback</button>
+                    <button type="reset">Reset Form</button>
+                </p>
+
+            </form>
+
+        </section>
+
+        <p>&copy; 2026 Git Technical Documentation. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
